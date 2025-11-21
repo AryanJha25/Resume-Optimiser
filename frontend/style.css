@@ -1,0 +1,59 @@
+/* ---------- Base UI ---------- */
+body {
+  background-color: #f8fafc;
+  font-family: "Inter", sans-serif;
+}
+
+/* ---------- Header ---------- */
+h1 {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 0.2em;
+}
+
+h3 {
+  color: #475569;
+  text-align: center;
+}
+
+/* ---------- Upload Boxes ---------- */
+.upload-box {
+  border: 2px dashed #94a3b8;
+  border-radius: 12px;
+  padding: 1.5em;
+  text-align: center;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* ---------- Metric Cards ---------- */
+.metric-card {
+  border-radius: 12px;
+  background-color: white;
+  padding: 1em;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.metric-title {
+  font-size: 0.9em;
+  color: #64748b;
+}
+
+.metric-value {
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+.metric-sub {
+  color: #94a3b8;
+}
+
+/* ---------- Tabs ---------- */
+.stTabs [data-baseweb="tab-list"] {
+  justify-content: center;
+}
+
+.stTabs [data-baseweb="tab"] {
+  font-weight: 600;
+}
